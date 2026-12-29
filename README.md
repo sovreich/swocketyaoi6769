@@ -1,12 +1,10 @@
 <div align="center">
-  <img src="https://files.catbox.moe/i9icit.png"
+  <img src="https://files.catbox.moe/i9icit.png"   
     
-<details>
-  <summary> art by friends</summary>
+  <details>
+  <summary> art by friend</summary>
 
-</div>
- 
- 
+
  
  <details>
   <summary>  𑣲.</summary>
@@ -22,6 +20,7 @@
         
 burp                             
 </details>
+
  <details>
   <summary>  𑣲.</summary>
 honorary host addon @silly-dotcom as the Oppenheimer enthusiast
