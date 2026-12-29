@@ -1,20 +1,10 @@
 <div align="center">
-  <img src="https://magma.com/api/message/file/6ab97998028aa0552505ac0b"
+  <img src="https://files.catbox.moe/i9icit.png"
+    
+<details>
+  <summary> art by friends</summary>
 
 </div>
-
-  <p align="center">
-  kaiser , kai , oppie
-</p>
-
- 
-  <p align="center">
-c*h always enc
-</p>
- 
- <p align="center">
-sign my ata
-</p>
  
  
  
@@ -34,27 +24,6 @@ burp
 </details>
  <details>
   <summary>  𑣲.</summary>
-honorary host addon @silly-dotcom as the Oppenheimer enthusiast      
-            
-
-                             
-</details>
-  <p align="center">
-     hi
-</p>
+honorary host addon @silly-dotcom as the Oppenheimer enthusiast
  
- 
- 
- </details>
-  <p align="center">
-     hhh
-</p>
-
-
- </details>
-  <p align="center">
-     "Prepare yourself!"
-</p>
- 
-<img width="200" height="100" alt="ezgif com-overlay" src="https://github.com/user-attachments/assets/3e3473cd-01b6-41c4-8390-8f37c61c8754" />
 
